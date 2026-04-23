@@ -58,6 +58,26 @@ body {
   position: relative;
 }
 
+.creator-button {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 6px 12px;
+  background-color: #e6b422;
+  color: #1f2a0e;
+  text-decoration: none;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 0.75rem;
+  transition: all 0.2s ease;
+  z-index: 10;
+}
+
+.creator-button:hover {
+  background-color: #fbd26a;
+  transform: scale(1.05);
+}
+
 /* Layout principal */
 .app-container {
   max-width: 1400px;

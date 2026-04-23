@@ -161,7 +161,7 @@ function App() {
       return;
     }
 
-    let message = "🍔 *PEDIDO CHAMO'S BURGER* 🍔\n";
+    let message = "🍔 *PEDIDO GMV BURGER* 🍔\n";
     message += "────────────────\n";
     cart.forEach(item => {
       message += `• ${item.name}  x${item.quantity}  → $${(item.price * item.quantity).toLocaleString()}\n`;
@@ -182,7 +182,7 @@ function App() {
   return (
     <div className="app">
       <header className="hero">
-        <h1>🍔 CHAMO'S BURGER</h1>
+        <h1>🍔 GMV BURGER</h1>
         <p>A la parrilla, todos los días · Como Dios Manda</p>
         <p>Carne jugosa, pan recién horneado y los ingredientes más frescos</p>
         <div className="hours">
@@ -190,6 +190,9 @@ function App() {
           Lun–Dom · 5:00 pm – 11:00 pm · Domicilios disponibles
           <Flame size={16} style={{ display: 'inline', marginLeft: '5px' }} />
         </div>
+        <a href="https://amandarina.cl" target="_blank" rel="noopener noreferrer" className="creator-button">
+          hecho por amandarina.cl
+        </a>
       </header>
 
       <div className="app-container">
@@ -204,7 +207,7 @@ function App() {
                     alt={burger.name}
                     className="burger-image"
                     onError={(e) => {
-                      e.target.src = 'https://via.placeholder.com/400x300/2c1a12/fbd26a?text=Chamo%27s+Burger';
+                      e.target.src = 'https://via.placeholder.com/400x300/2c1a12/fbd26a?text=GMV+Burger';
                     }}
                   />
                   {burger.isPopular && <span className="popular-badge">🔥 Más pedida</span>}
@@ -297,8 +300,11 @@ function App() {
       </div>
 
       <footer>
-        <p>🔥 Chamo's Burger · Sabor que enamora 🔥</p>
-        <small>© 2024 - Hecho con amor para los amantes de las buenas hamburguesas</small>
+        <p>🔥 GMV Burger · Sabor que enamora 🔥</p>
+        
+        <small>© 2024 - Hecho con amor para los amantes de las buenas hamburguesas
+          Proyecto realizado por Giovanny Mendoza Villamizar
+        </small>
       </footer>
     </div>
   );
